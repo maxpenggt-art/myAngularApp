@@ -1,0 +1,7 @@
+/* 1. Bootstrap first */
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* 2. Tailwind second */
+@import "tailwindcss";
+
+/* 3. Your custom styles below */
